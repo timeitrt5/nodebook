@@ -1,0 +1,6 @@
+{
+  "name": "Nodebook",
+  "description": "Local-first desktop workspace combining Bear-style Markdown notes, an infinite grid board, an interactive network graph, and a task planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
